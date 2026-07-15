@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDream - Découvrez le monde</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!--================ HEADER ================-->
+
+    <header>
+
+        <div class="logo">
+            TravelDream
+        </div>
+
+        <nav>
+
+            <ul id="menu">
+
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!--================ HERO ================-->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Explorez le monde avec TravelDream</h1>
+
+            <p>
+                Des voyages inoubliables vers les plus belles destinations de la planète.
+            </p>
+
+            <a href="#destinations" class="btn">
+                Découvrir
+            </a>
+
+        </div>
+
+    </section>
+
+    <!--================ DESTINATIONS ================-->
+
+    <section class="destinations" id="destinations">
+
+        <h2>Nos Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+
+                <h3>Paris</h3>
+
+                <p>
+                    Découvrez la ville lumière et ses monuments célèbres.
+                </p>
+
+                <button>Voir plus</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600" alt="Tokyo">
+
+                <h3>Tokyo</h3>
+
+                <p>
+                    Entre tradition et modernité.
+                </p>
+
+                <button>Voir plus</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=600" alt="Bali">
+
+                <h3>Bali</h3>
+
+                <p>
+                    Une île paradisiaque pour se détendre.
+                </p>
+
+                <button>Voir plus</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600" alt="Santorin">
+
+                <h3>Santorin</h3>
+
+                <p>
+                    Profitez des magnifiques couchers de soleil.
+                </p>
+
+                <button>Voir plus</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ GALLERY ================-->
+
+    <section class="gallery" id="gallery">
+
+        <h2>Galerie</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://picsum.photos/400/300?1">
+
+            <img src="https://picsum.photos/400/300?2">
+
+            <img src="https://picsum.photos/400/300?3">
+
+            <img src="https://picsum.photos/400/300?4">
+
+            <img src="https://picsum.photos/400/300?5">
+
+            <img src="https://picsum.photos/400/300?6">
+
+        </div>
+
+    </section>
+
+    <!--================ ABOUT ================-->
+
+    <section class="about" id="about">
+
+        <h2>Pourquoi choisir TravelDream ?</h2>
+
+        <div class="services">
+
+            <div>
+
+                <i class="fa-solid fa-plane"></i>
+
+                <h3>Voyages organisés</h3>
+
+                <p>Nous planifions tout pour vous.</p>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-globe"></i>
+
+                <h3>Destinations</h3>
+
+                <p>Plus de 100 pays disponibles.</p>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-dollar-sign"></i>
+
+                <h3>Prix abordables</h3>
+
+                <p>Les meilleurs tarifs garantis.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ CONTACT ================-->
+
+    <section class="contact" id="contact">
+
+        <h2>Contactez-nous</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Votre nom">
+
+            <input type="email" id="email" placeholder="Votre Email">
+
+            <textarea id="message" placeholder="Votre message"></textarea>
+
+            <button type="submit">
+                Envoyer
+            </button>
+
+        </form>
+
+        <p id="result"></p>
+
+    </section>
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <p>
+            © 2026 TravelDream | Projet HTML CSS JavaScript
+        </p>
+
+    </footer>
+
+    <button id="topBtn">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
